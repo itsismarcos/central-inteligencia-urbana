@@ -1,3 +1,10 @@
+## 📸 Captura de Tela
+
+Veja a Central de Inteligência Urbana em execução:
+
+![Central de Inteligência Urbana - Aplicativo em execução](Captura%20de%20tela%202026-12-04%20134931.png)
+
+
 # Central de Inteligência Urbana
 
 Aplicação desktop desenvolvida em C++17 para consulta de informações geográficas, climáticas e demográficas, além de cálculo de rotas e análise de dados entre cidades.
