@@ -274,7 +274,7 @@ void sincronizarWolfram(const std::string& cidadeQuery) {
     famososLocal.clear();
 
     std::string encoded = urlEncode(cidadeQuery);
-    std::wstring path = L"/v2/query?input=" + utf8ToWide(encoded) + L"&format=plaintext&output=json&appid=L8G9PAL4G8";
+    std::wstring path = L"/v2/query?input=" + utf8ToWide(encoded) + L"&format=plaintext&output=json&appid=SUACHAVE";
     std::string json = httpGet(L"api.wolframalpha.com", path);
 
     size_t pos = 0;
