@@ -100,7 +100,7 @@ Não publique sua chave de API em repositórios públicos.
 ### Compilação com MinGW
 
 ```bash
-g++ uberlandia_hub_pro.cpp -o UberlandiaHubPro.exe -mwindows -lwinhttp -lgdi32 -luser32 -std=c++17
+g++ ciu.cpp -o UberlandiaHubPro.exe -mwindows -lwinhttp -lgdi32 -luser32 -std=c++17
 ```
 
 ### Execução
